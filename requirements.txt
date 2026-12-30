@@ -1,0 +1,45 @@
+# Data processing
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Image processing
+opencv-python
+Pillow
+
+# Machine Learning
+scikit-learn
+torch
+torchvision
+
+# OCR
+pytesseract
+easyocr
+
+# Document processing
+pdf2image
+pymupdf
+
+# NLP and Transformers
+transformers
+datasets
+sentence-transformers
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+
+# Database
+sqlalchemy
+
+# Utilities
+python-dotenv
+pydantic
+tqdm
