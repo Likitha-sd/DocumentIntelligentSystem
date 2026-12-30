@@ -371,7 +371,3 @@ Document_Intelligence_project/
 - Building interactive applications using Streamlit.
 - Storing structured data using SQLite.
 - Evaluating information extraction pipelines.
-
-## Disclaimer
-
-DocuMind AI is an ongoing experimental project. The current application primarily uses OCR and rule-based extraction. Reported evaluation results correspond to specific research experiments and should not be interpreted as production-level performance.
