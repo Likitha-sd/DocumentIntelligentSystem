@@ -2,13 +2,18 @@
 
 An OCR-powered document intelligence system that converts receipt images into structured information using image preprocessing, text recognition, and rule-based information extraction.
 
-**Project Status:** Ongoing Development
+## DocuMind AI – Main Interface
+
+<img width="1862" height="902" alt="screenshot-1798628390409" src="https://github.com/user-attachments/assets/1e2e2ea8-6cc6-457c-805b-5376d1ed901e" />
+
 
 ## Overview
 
 Receipts contain valuable information such as merchant names, transaction dates, addresses, and payable amounts. However, extracting these details automatically is challenging because receipts differ in layout, formatting, image quality, and text positioning.
 
 DocuMind AI aims to automate this process by combining Optical Character Recognition (OCR), document processing, and information extraction.
+
+<img width="1718" height="899" alt="screenshot-179862841199_pic" src="https://github.com/user-attachments/assets/918215a7-df41-4a04-9533-6e064e8d0aca" />
 
 The project has two complementary components:
 
